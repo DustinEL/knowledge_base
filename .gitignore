@@ -1,0 +1,68 @@
+# ===== 敏感配置（务必忽略，绝不要提交）=====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Python / 虚拟环境 =====
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.installed.cfg
+
+# ===== uv / 包管理 =====
+.uv/
+# uv.lock 要提交，不要忽略
+
+# ===== 缓存类 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# ===== 项目运行产物 =====
+logs/
+*.log
+tmp/
+temp/
+.cache/
+
+# ===== 大文件 / 外部资料（不放代码仓库）=====
+doc/
+*.pdf
+*.zip
+
+# ===== 本地模型（D:/ai_models，防止误放进来）=====
+models/
+ai_models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# ===== IDE / 系统文件 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 其他 =====
+.env.local
+*.pyo
+dist/
